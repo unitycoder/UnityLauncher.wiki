@@ -1,4 +1,9 @@
-*You can now do this automatically in UnityLauncher Settings tab
+**You can now do this automatically in UnityLauncher Settings tab!**
+
+
+***
+
+If you want to add registry entry manually:
 
 You can add custom context menu item into windows Explorer to quickly open current folder as an unity project (with correct unity version automatically)
 
